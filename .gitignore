@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.lk97
+*.dec
+*.decrypted
+*.tampered.lk97
+test_files/*.lk97
+test_files/*.dec
+test_files/*.decrypted
+test_files/*.tampered.lk97
+.venv/
+.idea/
+.vscode/
